@@ -1,0 +1,7 @@
+# Vercel Deployment Configuration
+
+# Build settings are handled automatically by Vercel
+# This file can include environment variables and other settings
+
+# Optimize for production
+NODE_ENV=production
